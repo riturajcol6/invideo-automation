@@ -1,0 +1,19 @@
+# ── Core automation ───────────────────────────────────────────
+playwright==1.43.0
+
+# ── Google Drive API ──────────────────────────────────────────
+google-auth==2.29.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.128.0
+
+# ── .docx reading ─────────────────────────────────────────────
+python-docx==1.1.2
+
+# ── Environment variable loading ──────────────────────────────
+python-dotenv==1.0.1
+
+# ── HTTP client (for OpenClaw WhatsApp API calls) ─────────────
+requests==2.31.0
+
+# ── SSH client (for connecting to Hostinger VPS) ──────────────
+paramiko==3.4.0

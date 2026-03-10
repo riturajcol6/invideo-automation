@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv/
+venv/
+ENV/
+
+# Project specific
+service_account.json
+browser_profile/
+invideo_log.txt
+processed_file_ids.json
+error_*.png
+
+# Temporary / Debug files
+debug_out.txt
+test_vps_status.py
+check_gdrive_pending.py
+final_verify.txt
+test_result.txt
+openclaw_help.txt
+openclaw_message_help.txt
+
+# IDEs
+.vscode/
+.idea/
